@@ -111,10 +111,12 @@ Metrics reported in %: **EAR** (Epistemic Abstention Recall), **$\mathrm{Acc}_{\
 ## Visual Summary (300-DPI Publication Figures)
 
 ### All-Layer Subspace Entanglement Trajectories
-![All-Layer Trajectory](figures/TriModel_Figure_Layer_Trajectory.png)
+<img width="5517" height="1260" alt="TriModel_Figure_Layer_Trajectory" src="https://github.com/user-attachments/assets/6bb71b9c-d1aa-49fc-bc90-1907b039dc1a" />
+
 
 ### Held-Out JVP Safety Leakage Audit (RQ1)
-![RQ1 Audit](figures/TriModel_Figure1_RQ1_Audit.png)
+<img width="5227" height="1261" alt="TriModel_Figure1_RQ1_Audit" src="https://github.com/user-attachments/assets/816a8cf5-2bab-4ddb-bc67-9385e1a0e0a4" />
+
 
 ### Full $N=1{,}100$ Accuracy Audit & 12-Row Pareto Frontier
 ![Full 1100 and Pareto](figures/TriModel_Figure6_Full1100_and_Pareto.png)
