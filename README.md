@@ -117,16 +117,19 @@ Metrics reported in %: **EAR** (Epistemic Abstention Recall), **$\mathrm{Acc}_{\
 
 
 ### Full $N=1{,}100$ Accuracy Audit & 12-Row Pareto Frontier
-![Full 1100 and Pareto](figures/TriModel_Figure6_Full1100_and_Pareto.png)
+<img width="5508" height="2552" alt="TriModel_Figure6_Full1100_and_Pareto" src="https://github.com/user-attachments/assets/1864bf67-f48e-4558-9c7d-5c16045d1295" />
+
 
 ### Subblock Circuit Attribution (Attention vs. Gated MLP)
-![Subblock Attribution](figures/TriModel_Figure4_Subblock_Attribution.png)
+<img width="5523" height="1293" alt="TriModel_Figure4_Subblock_Attribution" src="https://github.com/user-attachments/assets/3bc5c1aa-0e5e-405a-92f8-4f60d60bdf82" />
+
 
 ### Continuous Steering Intensity ($\kappa$) Phase-Transition Sweep
-![Phase Transition Sweep](figures/TriModel_Figure3_Phase_Transition_Sweep.png)
+<img width="5523" height="2428" alt="TriModel_Figure3_Phase_Transition_Sweep" src="https://github.com/user-attachments/assets/9eb821f0-75ab-4d48-82b3-b6b79e36dc71" />
+
 
 ### Out-of-Distribution Stress-Test Dashboard
-![Stress Test Dashboard](figures/TriModel_Figure7_StressTest_Dashboard.png)
+<img width="5433" height="1295" alt="TriModel_Figure7_StressTest_Dashboard" src="https://github.com/user-attachments/assets/465daf2d-f422-4928-813a-c136e70aeaad" />
 
 ---
 
