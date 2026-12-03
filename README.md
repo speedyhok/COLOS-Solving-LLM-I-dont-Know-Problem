@@ -7,9 +7,7 @@
 [![Generations](https://img.shields.io/badge/Scale-29%2C460%20Evaluated%20Generations-orange)](#experimental-results)
 [![License](https://img.shields.io/badge/License-MIT-lightgrey)](#license)
 
-> **Links:** [Paper (PDF)](./Colos_Complete.pdf) · [Google Colab Notebook](#reproducibility--quickstart) · [LessWrong Write-Up](#)
-
----
+**Google Collab Notebook** :https://colab.research.google.com/drive/1lfXgI32dlKpvsiCfSVBZipn5l_1ueQ5K
 
 ## Overview
 
