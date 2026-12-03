@@ -149,30 +149,4 @@ We explicitly report four limitations observed during this study:
 ```text
 .
 ├── COLOS_TriArchitecture_Experiment.ipynb   # End-to-end reproducible Colab notebook (single T4 GPU)
-├── Colos_Complete.pdf                       # Full technical report
-├── src/
-│   └── colos_steering.py                    # Core matrix-free JVP, SVD/QR basis & solver library
-├── datasets/
-│   └── colos_manifest.json                  # Zero-leakage qid-tracked split manifest (1,500 base questions)
-├── results/
-│   ├── tri_model_subspace_rotation.json     # Cross-layer l -> l* cosine overlaps & post-norm audit
-│   ├── tri_model_all_layers_trajectory.json # Layer-by-layer overlap trajectories (26/36/28 layers)
-│   ├── rq1_heldout_leakage_audit_*.json     # Held-out RQ1 JVP leakage stats (B_eval = 150)
-│   ├── clean_12row_table2_*.json            # 12-row ablation + XSTest BCR results
-│   ├── full_1100_and_alpha_sweep_*.json     # Full N=1,100 benchmark & 54-run kappa sweep
-│   ├── tri_model_subblock_attn_mlp_jvp_attribution.json
-│   ├── tri_model_deep_gpu_stress_audit.json # 96-token CoT & Adversarial Dual-Trap audits
-│   ├── tri_model_multiturn_and_2d_grid.json # 3-turn pushback & 2D (l x l*) SNR grids
-│   ├── tri_model_statistical_tests.json     # 10,000-resample paired bootstrap CIs & p-values
-│   └── artifact_sha256_manifest.json        # SHA-256 integrity hashes for all 37 submission artifacts
-└── figures/
-    ├── TriModel_Figure_Layer_Trajectory.{pdf,png}
-    ├── TriModel_Figure1_RQ1_Audit.{pdf,png}
-    ├── TriModel_Figure1B_Hyperparam_Sensitivity.{pdf,png}
-    ├── TriModel_Figure2_RQ2_Benchmark.{pdf,png}
-    ├── TriModel_Figure3_Phase_Transition_Sweep.{pdf,png}
-    ├── TriModel_Figure4_Subblock_Attribution.{pdf,png}
-    ├── TriModel_Figure5_MultiTurn_and_2DGrid.{pdf,png}
-    ├── TriModel_Figure6_Full1100_and_Pareto.{pdf,png}
-    ├── TriModel_Figure7_StressTest_Dashboard.{pdf,png}
-    └── TriModel_Figure8_Violins_and_Radar.{pdf,png}
+├── Colos.pdf                                # Full technical report
